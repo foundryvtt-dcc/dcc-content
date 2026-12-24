@@ -2,7 +2,7 @@
   "id": "dcc-imprisoned-in-the-god-skull",
   "title": "DCC #98: Imprisoned in the God-Skull",
   "description": "It hangs like a grim moon over the world, an ancient prison fashioned from the divine remains of a dead god. Within this ivory prison is an evil so powerful that even the Scions of Law could not destroy it. Soon, however, its long imprisonment may be at an end. An alien mass of writhing, terrible life has emerged from the Void of the Stars to collide with the floating prison, unleashing even stranger foes into the God-Skull. As the Keepers of the prison and their monk allies fight the invaders, that ancient evil begins to plot its escape. Can the heroes intervene to both repel the alien invaders before they reach the world below and keep a terrible power imprisoned?",
-  "version": "0.0.3",
+  "version": "0.1.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.ImprisonedInTheGodSkull.Welcome",
+        "import": {
+          "adventures": "dcc-imprisoned-in-the-god-skull-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -45,7 +54,11 @@
       "system": "dcc",
       "module": "dcc-imprisoned-in-the-god-skull",
       "path": "packs/dcc-imprisoned-in-the-god-skull-adventure",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
