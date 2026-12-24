@@ -12,19 +12,44 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.95"
+        }
       }
     ]
   },
-  "version": "1.3.0",
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.Annual1.Welcome",
+        "import": {
+          "packs": {
+            "dcc-annual-monsters": true,
+            "dcc-annual-magic-items": true,
+            "dcc-annual-spells": true,
+            "dcc-annual-text": true,
+            "dcc-annual-spell-journals": false,
+            "dcc-annual-table-journals": false,
+            "dcc-annual-tables": false,
+            "dcc-annual-spell-tables": false,
+            "dcc-annual-disapproval": false
+          }
+        }
+      },
+      "tables": {
+        "disapproval": {
+          "pack": "dcc-annual-disapproval",
+          "setting": "registerDisapproval"
+        }
+      }
+    }
+  },
+  "version": "1.4.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
-  "esmodules": [
-    "module/dccAnnual.js"
-  ],
   "languages": [
     {
       "lang": "en",
@@ -32,7 +57,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-annual-1/v1.3.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-annual-1/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "license": "LICENSE.txt",
   "protected": true,
