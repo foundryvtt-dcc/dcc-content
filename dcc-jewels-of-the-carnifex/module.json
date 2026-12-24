@@ -7,7 +7,7 @@
       "name": "Harley Stroh | Foundry Conversion by The DCC Foundry Volunteer Team (https://discord.gg/2PR9YH9)"
     }
   ],
-  "version": "1.5.0",
+  "version": "1.5.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -53,7 +53,10 @@
       "module": "dcc-jewels-of-the-carnifex",
       "path": "packs/dcc-jewels-of-the-carnifex-adventure",
       "type": "Adventure",
-      "private": false
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
