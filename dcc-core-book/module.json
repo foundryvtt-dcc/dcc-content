@@ -22,20 +22,103 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.95"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "version": "1.5.16",
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.CoreBook.Welcome",
+        "showOnUpdate": true,
+        "import": {
+          "packs": {
+            "dcc-core-creatures": true,
+            "dcc-core-men-and-magicians": true,
+            "dcc-core-armor": false,
+            "dcc-core-ammunition": false,
+            "dcc-core-equipment": false,
+            "dcc-core-mounts": false,
+            "dcc-core-weapons": false,
+            "dcc-core-spells-cleric-1": false,
+            "dcc-core-spells-cleric-2": false,
+            "dcc-core-spells-cleric-3": false,
+            "dcc-core-spells-cleric-4": false,
+            "dcc-core-spells-cleric-5": false,
+            "dcc-core-spells-wizard-1": false,
+            "dcc-core-spells-wizard-2": false,
+            "dcc-core-spells-wizard-3": false,
+            "dcc-core-spells-wizard-4": false,
+            "dcc-core-spells-wizard-5": false,
+            "dcc-core-spells-patron": false,
+            "dcc.dcc-userguide": false,
+            "dcc-core-journals": false,
+            "dcc-core-text": true,
+            "dcc-core-creatures-journals": false,
+            "dcc-core-men-and-magicians-journals": false
+          }
+        }
+      },
+      "tables": {
+        "criticalHits": {
+          "pack": "dcc-core-crits-and-fumbles",
+          "setting": "registerCriticalHits"
+        },
+        "divineAid": {
+          "pack": "dcc-core-spell-tables-cleric",
+          "table": "Divine Aid",
+          "setting": "registerDivineAidTable"
+        },
+        "fumble": {
+          "pack": "dcc-core-crits-and-fumbles",
+          "table": "Table 4-2: Fumbles",
+          "setting": "registerFumbleTable"
+        },
+        "npcFumbles": {
+          "setting": "registerNPCFumbleTables"
+        },
+        "disapproval": {
+          "pack": "dcc-core-disapproval",
+          "setting": "registerDisapproval"
+        },
+        "mightyDeeds": {
+          "pack": "dcc-core-deed-tables",
+          "setting": "registerMightyDeedsTables"
+        },
+        "layOnHands": {
+          "pack": "dcc-core-spell-tables-cleric",
+          "table": "Lay On Hands",
+          "setting": "registerLayOnHandsTable"
+        },
+        "levelData": {
+          "pack": "dcc-class-level-data",
+          "setting": "registerLevelDataPack"
+        },
+        "mercurialMagic": {
+          "pack": "dcc-core-tables",
+          "table": "Table 5-2: Mercurial Magic",
+          "setting": "registerMercurialMagicTable"
+        },
+        "turnUnholy": {
+          "pack": "dcc-core-spell-tables-cleric",
+          "table": "Turn Unholy",
+          "setting": "registerTurnUnholyTable"
+        }
+      }
+    }
+  },
+  "version": "1.6.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
   "esmodules": [
-    "module/dccCoreBook.js"
+    "module/babele.js"
   ],
   "languages": [
     {
