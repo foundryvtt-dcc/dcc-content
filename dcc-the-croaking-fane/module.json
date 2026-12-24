@@ -2,7 +2,7 @@
   "id": "dcc-the-croaking-fane",
   "title": "DCC #77: The Croaking Fane",
   "description": "For as long as men remember, the Lord of Evil Amphibians carried out unspeakable rites in his squatting temples situated far from civilization. Tales of human sacrifice, squirming servants, and rich but loathsome treasures were whispered of his followers. Now, unexpectedly, his servants have seemingly vanished, leaving behind their fanes to molder in the marshes. A brave band of adventurers gathers to explore one such tabernacle, eager to discover what riches—and terrors—the Lord of Evil Amphibians has left behind…",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.TheCroakingFane.Welcome",
+        "import": {
+          "adventures": "dcc-the-croaking-fane-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -34,7 +43,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-croaking-fane/v1.5.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-croaking-fane/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
   "protected": true,
@@ -45,7 +54,11 @@
       "system": "dcc",
       "module": "dcc-the-croaking-fane",
       "path": "packs/dcc-the-croaking-fane-adventure",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
