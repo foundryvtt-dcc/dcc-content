@@ -8,15 +8,12 @@
       "flags": {}
     }
   ],
-  "version": "1.3.0",
+  "version": "1.4.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
   "styles": [
     "styles/dcc-frozen-in-time.css"
   ],
@@ -25,9 +22,21 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ]
+  },
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.FrozenInTime.Welcome",
+        "import": {
+          "adventures": "dcc-frozen-in-time-adventure"
+        }
+      }
+    }
   },
   "languages": [
     {
@@ -37,7 +46,7 @@
       "flags": {}
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-frozen-in-time/v1.3.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-frozen-in-time/module.json",
   "protected": true,
   "packs": [
     {
@@ -47,7 +56,7 @@
       "type": "Adventure",
       "system": "dcc",
       "ownership": {
-        "PLAYER": "OBSERVER",
+        "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
     }

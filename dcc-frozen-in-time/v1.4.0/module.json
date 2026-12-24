@@ -1,0 +1,64 @@
+{
+  "id": "dcc-frozen-in-time",
+  "title": "DCC #79: Frozen in Time",
+  "description": "DCC #79: Frozen in Time for Foundry VTT",
+  "authors": [
+    {
+      "name": "Michael Curtis | Foundry Conversion by The DCC Foundry Volunteer Team (https://discord.gg/2PR9YH9)",
+      "flags": {}
+    }
+  ],
+  "version": "1.4.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "styles": [
+    "styles/dcc-frozen-in-time.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dcc",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.FrozenInTime.Welcome",
+        "import": {
+          "adventures": "dcc-frozen-in-time-adventure"
+        }
+      }
+    }
+  },
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-frozen-in-time/module.json",
+  "protected": true,
+  "packs": [
+    {
+      "name": "dcc-frozen-in-time-adventure",
+      "label": "DCC #79: Frozen in Time Adventure",
+      "path": "packs/dcc-frozen-in-time-adventure",
+      "type": "Adventure",
+      "system": "dcc",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ]
+}
