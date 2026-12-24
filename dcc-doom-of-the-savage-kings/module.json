@@ -2,7 +2,7 @@
   "id": "dcc-doom-of-the-savage-kings",
   "title": "DCC #66.5: Doom of the Savage Kings - Level 1",
   "description": "High above the windswept moors and darksome woods, the village of Hirot is under siege. Each night, as the sun sinks beneath the western mountains and the candles burn low, a devil-beast stalks the village streets, unleashing its savage fury on the living. From warlord to pauper, crone to child, no one is safe.\nDefeating the immortal hound will require more than mere blades or even spells. To slay the beast, the characters must delve into the mysteries of the land and its Savage Kings. Only then, armed with relics forged from a bloody past, can the most cunning and courageous of adventurers challenge the hound of Hirot!",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.DoomOfTheSavageKings.Welcome",
+        "import": {
+          "adventures": "dcc-doom-of-the-savage-kings-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -34,7 +43,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-doom-of-the-savage-kings/v1.4.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-doom-of-the-savage-kings/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "protected": true,
   "packs": [
@@ -44,7 +53,11 @@
       "path": "packs/dcc-doom-of-the-savage-kings-adventure",
       "type": "Adventure",
       "module": "dcc-doom-of-the-savage-kings",
-      "system": "dcc"
+      "system": "dcc",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
