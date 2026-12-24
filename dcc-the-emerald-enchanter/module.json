@@ -7,23 +7,32 @@
       "name": "Joseph Goodman | Foundry Conversion by The DCC Foundry Volunteer Team (https://discord.gg/2PR9YH9)"
     }
   ],
-  "version": "1.5.0",
+  "version": "1.6.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
   "relationships": {
     "systems": [
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ]
+  },
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.TheEmeraldEnchanter.Welcome",
+        "import": {
+          "adventures": "dcc-the-emerald-enchanter-adventure"
+        }
+      }
+    }
   },
   "languages": [
     {
@@ -32,7 +41,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-emerald-enchanter/v1.5.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-emerald-enchanter/module.json",
   "protected": true,
   "packs": [
     {
@@ -40,7 +49,11 @@
       "label": "DCC #69: The Emerald Enchanter Adventure",
       "system": "dcc",
       "module": "dcc-the-emerald-enchanter",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
