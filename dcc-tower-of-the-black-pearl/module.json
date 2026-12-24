@@ -2,7 +2,7 @@
   "id": "dcc-tower-of-the-black-pearl",
   "title": "DCC #79.5: Tower of the Black Pearl",
   "description": "<p><strong>A Level 1 Adventure</strong></p>\n<p>Once every decade, the tides of the Empyrean Ocean recede far enough to reveal the highest eaves of a mysterious undersea tower. Long ago this was an eldritch fastness of Sezrekan the Elder, the most wicked wizard ever to plague the Known World, but now the tower is known simply as the final resting place of the fabled Black Pearl – an artifact rumored to bring doom upon all who dare to posses it.</p>\n<p>Tonight the moon nearly fills the sky, and the tides have already begun to recede. Adventurers have eight short hours to explore the tower before the dark waters return. The fabled Black Pearl will be theirs for the taking…if they can survive the Pearl’s curse.</p>",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -19,13 +19,22 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ]
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.TowerOfTheBlackPearl.Welcome",
+        "import": {
+          "adventures": "dcc-tower-of-the-black-pearl-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -34,7 +43,7 @@
       "flags": {}
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-tower-of-the-black-pearl/v1.3.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-tower-of-the-black-pearl/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
   "protected": true,
@@ -46,7 +55,7 @@
       "type": "Adventure",
       "system": "dcc",
       "ownership": {
-        "PLAYER": "OBSERVER",
+        "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
     }
