@@ -7,25 +7,34 @@
       "name": "Jennell Jaquays and Bob Brinkman | Foundry Conversion by The DCC Foundry Volunteer Team (https://discord.gg/2PR9YH9)"
     }
   ],
-  "version": "0.2.2",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
   "relationships": {
     "systems": [
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
+  },
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.DarkTower.Welcome",
+        "import": {
+          "adventures": "dcc-dark-tower-adventure"
+        }
+      }
+    }
   },
   "languages": [
     {
@@ -45,7 +54,11 @@
       "system": "dcc",
       "module": "dcc-dark-tower",
       "path": "packs/dcc-dark-tower-adventure",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }

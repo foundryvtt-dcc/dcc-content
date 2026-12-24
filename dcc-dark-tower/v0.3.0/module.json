@@ -1,0 +1,64 @@
+{
+  "id": "dcc-dark-tower",
+  "title": "DCC – Dark Tower",
+  "description": "DCC – Dark Tower for FoundryVTT",
+  "authors": [
+    {
+      "name": "Jennell Jaquays and Bob Brinkman | Foundry Conversion by The DCC Foundry Volunteer Team (https://discord.gg/2PR9YH9)"
+    }
+  ],
+  "version": "0.3.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dcc",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
+      }
+    ],
+    "requires": [],
+    "conflicts": []
+  },
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.DarkTower.Welcome",
+        "import": {
+          "adventures": "dcc-dark-tower-adventure"
+        }
+      }
+    }
+  },
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-dark-tower/module.json",
+  "url": "https://github.com/foundryvtt-dcc/dcc-content",
+  "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
+  "protected": true,
+  "packs": [
+    {
+      "name": "dcc-dark-tower-adventure",
+      "label": "DCC – Dark Tower Adventure",
+      "system": "dcc",
+      "module": "dcc-dark-tower",
+      "path": "packs/dcc-dark-tower-adventure",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ]
+}
