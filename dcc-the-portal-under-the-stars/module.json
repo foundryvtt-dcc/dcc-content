@@ -2,7 +2,7 @@
   "id": "dcc-the-portal-under-the-stars",
   "title": "DCC Funnel - The Portal Under the Stars - Level 0",
   "description": "Every 50 years, the Empty Star rises in the night sky. You and your peasant friends aren't going to miss this chance to see what secrets it reveals in the old stone mounds. (This is the adventure from the core book).",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.ThePortalUnderTheStars.Welcome",
+        "import": {
+          "adventures": "dcc-the-portal-under-the-stars-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -34,7 +43,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-portal-under-the-stars/v1.5.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-the-portal-under-the-stars/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
   "protected": true,
@@ -45,12 +54,16 @@
       "path": "packs/dcc-the-portal-under-the-stars-adventure",
       "type": "Adventure",
       "module": "dcc-the-portal-under-the-stars",
-      "system": "dcc"
+      "system": "dcc",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "dcc-portal-macros",
       "label": "The Portal Under the Stars Macros",
-      "path": "packs/dcc-portal-macros.db",
+      "path": "packs/dcc-portal-macros",
       "type": "Macro",
       "module": "dcc-the-portal-under-the-stars",
       "system": "dcc"
