@@ -2,7 +2,7 @@
   "id": "dcc-beyond-the-black-gate",
   "title": "DCC #72: Beyond the Black Gate",
   "description": "Summoned by a coven of foul witches, the adventurers are bid through the Black Gate and across the multiverse, in pursuit of the crown of the fallen Horned King. There, in the icebound gloom of Thrice-Tenth Kingdom, they must pit their wits and brawn against his dread servants. His sullen citadel looms above the darksome woods and elfin ice caves, ruling over the mystic kingdom. Do you dare to ascend the throne of bones and declare yourself master of the Wild Hunt? Whatever your answer, the land beyond the Black Gate is sure to present a grim challenge for the even the hardiest of adventurers!",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.BeyondTheBlackGate.Welcome",
+        "import": {
+          "adventures": "dcc-beyond-the-black-gate-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -34,7 +43,7 @@
       "path": "lang/en.json"
     }
   ],
-  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-beyond-the-black-gate/v0.1.0/module.json",
+  "manifest": "https://raw.githubusercontent.com/foundryvtt-dcc/dcc-content/main/dcc-beyond-the-black-gate/module.json",
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
   "protected": true,
@@ -45,7 +54,11 @@
       "system": "dcc",
       "module": "dcc-beyond-the-black-gate",
       "path": "packs/dcc-beyond-the-black-gate-adventure",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
