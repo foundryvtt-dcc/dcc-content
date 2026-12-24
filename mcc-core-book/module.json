@@ -2,7 +2,7 @@
   "id": "mcc-core-book",
   "title": "MCC Core Book",
   "description": "Core Book for Mutant Crawl Classics in FoundryVTT!",
-  "version": "0.1.7",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -23,8 +23,8 @@
         "id": "dcc",
         "type": "system",
         "compatibility": {
-          "minimum": "0.70.0",
-          "verified": "0.70.0"
+          "minimum": "0.70.95",
+          "verified": "0.70.95"
         }
       }
     ]
@@ -35,6 +35,28 @@
   "flags": {
     "hotReload": {
       "extensions": ["js", "css", "html", "json"]
+    },
+    "dcc": {
+      "welcome": {
+        "langRoot": "MCC.CoreBook.Welcome",
+        "logo": "modules/mcc-core-book/assets/images/mutant-crawl-classics-logo.webp",
+        "showOnUpdate": true,
+        "import": {
+          "packs": {
+            "mcc-core-text": true,
+            "mcc-core-creatures": true,
+            "mcc-core-pregens-level-zero": false,
+            "mcc-core-pregens-upper-level": false,
+            "mcc-core-mutations": false,
+            "mcc-core-ai-programs": false,
+            "mcc-core-artifacts": false,
+            "mcc-core-occupation-items": false,
+            "mcc-core-tables": false,
+            "mcc-core-adventure-weirding-music": false,
+            "mcc-core-adventure-salvage-pits": false
+          }
+        }
+      }
     }
   },
   "styles": [
@@ -172,14 +194,22 @@
       "label": "The Weirding Music of Xocust Mountain",
       "path": "packs/mcc-core-adventure-weirding-music",
       "system": "dcc",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "mcc-core-adventure-salvage-pits",
       "label": "Under the Salvage Pits",
       "path": "packs/mcc-core-adventure-salvage-pits",
       "system": "dcc",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
