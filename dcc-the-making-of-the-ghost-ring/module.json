@@ -2,7 +2,7 @@
   "id": "dcc-the-making-of-the-ghost-ring",
   "title": "DCC #85: The Making of the Ghost Ring",
   "description": "To save a soul and forge a ring! A ghostly enchantress calls for aid, her salvation hanging in the balance. Brave heroes are needed to complete the creation of a magical ring, a process that will take them from gritty city streets to sun-scorched deserts to the ruins of an ancient fortress atop a windswept peak. Are the adventurers up to the task or shall a sinister demon claim the souls of not only the enchantress but the heroes as well? Only luck, courage, and wits will triumph against adversity and allow the adventurers to claim the Ghost Ring for themselves!",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -18,15 +18,24 @@
       {
         "id": "dcc",
         "type": "system",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "0.70.94"
+        }
       }
     ],
     "requires": [],
     "conflicts": []
   },
-  "esmodules": [
-    "module/dccModule.js"
-  ],
+  "flags": {
+    "dcc": {
+      "welcome": {
+        "langRoot": "DCC.TheMakingOfTheGhostRing.Welcome",
+        "import": {
+          "adventures": "dcc-the-making-of-the-ghost-ring-adventure"
+        }
+      }
+    }
+  },
   "languages": [
     {
       "lang": "en",
@@ -45,7 +54,11 @@
       "system": "dcc",
       "module": "dcc-the-making-of-the-ghost-ring",
       "path": "packs/dcc-the-making-of-the-ghost-ring-adventure",
-      "type": "Adventure"
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     }
   ]
 }
