@@ -20,7 +20,7 @@
       "flags": {}
     }
   ],
-  "version": "0.2.1.0",
+  "version": "0.2.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -35,8 +35,8 @@
         "id": "dcc",
         "type": "system",
         "compatibility": {
-          "minimum": "0.70.0",
-          "verified": "0.70.0"
+          "minimum": "0.70.95",
+          "verified": "0.70.95"
         }
       }
     ],
@@ -64,7 +64,29 @@
   "url": "https://github.com/foundryvtt-dcc/dcc-content",
   "bugs": "https://github.com/foundryvtt-dcc/dcc-content/issues",
   "flags": {
-    "canUpload": true
+    "canUpload": true,
+    "dcc": {
+      "welcome": {
+        "langRoot": "XCC.CoreBook.Welcome",
+        "logo": "modules/xcc-core-book/assets/images/xcc-logo.webp",
+        "import": {
+          "packs": {
+            "xcc-core-creatures": true,
+            "xcc-core-people": true,
+            "xcc-core-weapons": false,
+            "xcc-core-ammunition": false,
+            "xcc-core-armor": false,
+            "xcc-core-equipment": false,
+            "xcc-core-occupation-items": false,
+            "xcc-core-sponsorship-rewards": false,
+            "xcc-core-spells-blaster": false,
+            "xcc-core-spells-gnome": false,
+            "xcc-core-spells-patron": false,
+            "xcc-core-text": true
+          }
+        }
+      }
+    }
   },
   "packs": [
     {
